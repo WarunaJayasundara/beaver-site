@@ -1,0 +1,73 @@
+@import url("https://fonts.googleapis.com/css2?family=Jaro:wght@400&display=swap");
+
+.navbar {
+  width: 100%;
+  position: fixed;
+  top: 0;
+  z-index: 50;
+  padding: 22px 60px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  background: rgba(0, 0, 0, 0); 
+  border-bottom: none !important; 
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nav-logo {
+  width: 40px;
+  height: 40px;
+}
+
+.nav-title {
+  font-family: "Jaro", sans-serif;
+  font-size: 20px;
+  color: white;
+  letter-spacing: 1px;
+}
+
+
+.nav-links {
+  display: flex;
+  gap: 70px;
+}
+
+
+.nav-item {
+  position: relative;
+  font-family: "Jaro", sans-serif;
+  font-size: 22px;
+  color: white;
+  text-decoration: none;
+  padding-bottom: 5px;
+}
+
+
+.nav-item::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 3px;
+  background: white;
+  left: 0;
+  bottom: 0;
+  transition: 0.35s ease;
+}
+
+
+.nav-item:hover::after,
+.nav-item.active::after {
+  width: 100%;
+}
+
+
+.nav-item.active {
+  color: white !important;
+}

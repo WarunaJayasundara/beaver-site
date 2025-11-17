@@ -1,0 +1,62 @@
+@import url("https://fonts.googleapis.com/css2?family=Jaro:wght@400&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Bruno+Ace&display=swap");
+
+.home-page {
+  width: 100%;
+  height: 1018px; 
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  overflow: hidden;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+.home-content {
+  position: absolute;
+  top: 180px;
+  left: 60px;
+  width: 775px;
+  z-index: 2;
+}
+
+.hero-title {
+  font-family: "Jaro", sans-serif;
+  font-size: 120px;
+  line-height: 130px;
+  color: #54BC79;
+  margin: 0 0 20px;
+}
+
+.hero-desc {
+  font-family: "Bruno Ace", sans-serif;
+  font-size: 22px;
+  color: white;
+  margin: 20px 0;
+  width: 80%;
+}
+
+.cta-btn {
+  margin-top: 20px;
+  padding: 18px 32px;
+  font-size: 16px;
+  font-family: "Bruno Ace", sans-serif;
+
+  background: transparent;
+  color: white;
+  border: 2px solid #31BB95;
+  border-radius: 8px;
+  cursor: pointer;
+
+  transition: 0.3s ease;
+}
+
+.cta-btn:hover {
+  background: #31BB95;
+  color: black;
+}

@@ -1,0 +1,127 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Base font */
+:root{
+  --hero-title-min: 36px;   /* mobile minimum */
+  --hero-title-max: 120px;  /* desktop max from Figma */
+}
+
+/* smart clamp for hero title: scales smoothly */
+.hero-title-size {
+  font-size: clamp(var(--hero-title-min), calc(2.8vw + 16px), var(--hero-title-max));
+  /* clamp(min, preferred, max) — tuned for smooth scaling */
+}
+
+/* Slightly larger for tablets/laptops when needed (Tailwind handles this too). */
+.hero-line-height {
+  line-height: 1.25; /* will be augmented inline for exact desktop value using style prop */
+}
+body {
+  margin: 0;
+  padding: 0;
+  background: #000;
+  font-family: 'Jaro', sans-serif;
+}
+
+.hero-section {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.hero-section img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.55);
+}
+
+.navbar {
+  position: absolute;
+  top: 40px;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 80px;
+  z-index: 10;
+}
+
+.nav-left img {
+  width: 48px;
+}
+
+.nav-left p {
+  margin: 0;
+  color: white;
+  font-size: 20px;
+  line-height: 20px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 50px;
+}
+
+.nav-links a {
+  color: white;
+  font-size: 22px;
+  text-decoration: none;
+}
+
+.active-link {
+  border-bottom: 3px solid white;
+  padding-bottom: 3px;
+}
+
+.hero-text {
+  position: absolute;
+  top: 25%;
+  left: 6%;
+  color: white;
+  width: 45%;
+}
+
+.hero-title {
+  font-size: 120px;
+  line-height: 140px;
+  color: #54BC79;
+}
+
+.hero-desc {
+  font-size: 32px;
+  margin-top: 20px;
+}
+
+.hero-btn {
+  margin-top: 40px;
+  border: 2px solid #31BB95;
+  border-radius: 8px;
+  padding: 12px 25px;
+  display: inline-block;
+}
+
+.hero-btn span {
+  font-family: 'Bruno Ace', sans-serif;
+  font-size: 16px;
+  color: white;
+}
+
+/* button neon outline */
+.btn-outline {
+  border: 2px solid #31BB95;
+}
+
+/* small utility: content container sized like Figma base but responsive */
+.container-1440 {
+  max-width: 1440px;
+}
+
+/* make sure images cover properly */
+.object-cover-center {
+  object-fit: cover;
+  object-position: center;
+}
