@@ -18,8 +18,8 @@ export default function Home() {
         </h1>
 
         <p className="hero-desc">
-          At Beaver Creation, we craft unforgettable experiences & cutting-edge
-          solutions in music, gaming, animation, tech, and beyond.
+          At Beaver Creation, we craft unforgettable experiences & cutting-edgesolutions in music, gaming, animation, tech,
+          and beyond.
         </p>
 
         <button className="cta-btn">Let’s Get Together</button>

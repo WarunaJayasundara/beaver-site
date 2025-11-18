@@ -65,7 +65,7 @@
   width: 100%;
 }
 
-/* remove default blue highlight */
+
 .nav-item.active {
   color: white;
 }

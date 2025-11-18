@@ -6,10 +6,15 @@ import "../styles/Navbar.css";
 export default function Navbar() {
   return (
     <nav className="navbar">
-      <div className="nav-left">
+
+      {/* Make whole left area clickable */}
+      <NavLink to="/" className="nav-left">
         <img src={logo} className="nav-logo" alt="logo" />
-        <span className="nav-title">BEAVER STUDIO</span>
-      </div>
+        <span className="nav-title">
+          BEAVER <br />
+          STUDIO
+        </span>
+      </NavLink>
 
       <div className="nav-links">
         <NavLink to="/" end className="nav-item">
