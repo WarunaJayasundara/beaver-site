@@ -3,39 +3,36 @@
 
 .navbar {
   width: 100%;
-  padding: 25px 60px 10px; /* top padding pushes it down PERFECTLY */
+  padding: 25px 60px 10px;
   position: fixed;
   top: 0;
   left: 0;
-  z-index: 100;
+  z-index: 999;
 
   display: flex;
   justify-content: space-between;
   align-items: center;
 
   background: transparent;
-  border-bottom: none !important;
-  margin-top: 20px
 }
+
+
 
 .nav-left {
   display: flex;
   align-items: center;
   gap: 12px;
   text-decoration: none;
-  cursor: pointer;
-
 }
 
 .nav-left span {
   color: white;
 }
 
-
-
 .nav-logo {
   width: 40px;
   height: 40px;
+  
 }
 
 .nav-title {
@@ -46,33 +43,31 @@
 }
 
 
+
 .nav-links {
   display: flex;
-  gap: 85px;   
+  gap: 85px;
 }
 
 .nav-item {
   position: relative;
-  font-family: "Jaro", sans-serif;
-  font-size: 22px;
   color: white;
+  font-family: "Jaro";
+  font-size: 22px;
   text-decoration: none;
   padding-bottom: 4px;
 }
-
 
 .nav-item::after {
   content: "";
   position: absolute;
   left: 0;
   bottom: 0;
-
-  width: 0;
   height: 3px;
+  width: 0;
   background: white;
-  transition: width 0.35s ease;
+  transition: 0.35s;
 }
-
 
 .nav-item:hover::after,
 .nav-item.active::after {
@@ -80,6 +75,118 @@
 }
 
 
-.nav-item.active {
-  color: white !important;
+
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.hamburger span {
+  width: 28px;
+  height: 3px;
+  background: white;
+  transition: 0.3s;
+}
+
+.hamburger.open span:nth-child(1) {
+  transform: rotate(45deg) translateY(8px);
+}
+.hamburger.open span:nth-child(2) {
+  opacity: 0;
+}
+.hamburger.open span:nth-child(3) {
+  transform: rotate(-45deg) translateY(-8px);
+}
+
+
+
+.mobile-menu {
+  position: fixed;
+  top: 0;
+  right: -100%;
+  width: 55%;
+  height: 100vh;
+  padding: 40px 20px;
+
+  background: rgba(0, 0, 0, 0.88);
+  backdrop-filter: blur(6px);
+
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+
+  transition: 0.4s ease;
+}
+
+.mobile-menu.show {
+  right: 0;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 30px;
+  align-self: flex-end;
+  cursor: pointer;
+}
+
+.mobile-item {
+  font-family: "Jaro";
+  font-size: 25px;
+  color: white;
+  text-decoration: none;
+  position: relative;
+}
+
+.mobile-item::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -8px;
+  width: 0;
+  height: 3px;
+  background: white;
+  transition: 0.3s;
+}
+
+.mobile-item:hover::after {
+  width: 100%;
+}
+
+
+
+@media (max-width: 992px) {
+  .nav-links {
+    gap: 45px;
+  }
+
+  .nav-item {
+    font-size: 18px;
+  }
+
+  .nav-title {
+    font-size: 18px;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .navbar {
+    padding: 20px 25px;
+  }
+
+  .nav-title {
+    font-size: 18px;
+  }
 }
