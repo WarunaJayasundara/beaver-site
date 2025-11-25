@@ -63,9 +63,7 @@
   -webkit-text-fill-color: transparent;
 }
 
-/* ---------------------------
-   ALIGNMENT FIX (equal top gaps)
-----------------------------*/
+
 
 .about-card--who,
 .about-card--mission {
@@ -92,7 +90,7 @@
 
 .about-card--mission .about-line {
   width: 767.51px;
-  margin-left: calc(580.46px - 86.5px);
+  margin-left: calc(580.46px - 35.5px);
 }
 
 .about-card--vision .about-line {
