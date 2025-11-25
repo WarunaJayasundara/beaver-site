@@ -28,6 +28,7 @@
   position: relative;
   z-index: 2;
   width: 1278.64px;
+  height: 602px;
   margin-left: 86.5px;
   padding-top: 200px;
   box-sizing: border-box;
@@ -75,18 +76,15 @@
   margin-top: 120px;
 }
 
-/* ---------------------------
-   WHITE LINE TOP OF HEADING
-----------------------------*/
+
 
 .about-line {
   height: 2px;
   background: rgba(255,255,255,0.95);
-  margin-bottom: 22px;  /* space between line and heading */
-  margin-top: 0;        /* remove top spacing */
+  margin-bottom: 22px;  
 }
 
-/* exact Figma widths */
+
 .about-card--who .about-line {
   width: 767.51px;
   margin-left: 3.91px;
@@ -102,9 +100,8 @@
   margin-left: 3.91px;
 }
 
-/* ---------------------------
-   TITLES
-----------------------------*/
+
+
 
 .about-card--who .about-title {
   width: 416.6px;
@@ -114,7 +111,7 @@
   width: 383.79px;
   height: 100px;
   display: block;
-  margin-left: calc(981.35px - 86.5px);
+  margin-left: calc(981.35px - 35.5px);
   text-align: right;
 }
 
@@ -125,9 +122,8 @@
   text-align: left;
 }
 
-/* ---------------------------
-   PARAGRAPHS
-----------------------------*/
+
+
 
 .about-text {
   font-size: 24px;
@@ -145,7 +141,7 @@
 
 .about-card--mission .about-text {
   width: 800.97px;
-  margin-left: calc(550.94px - 86.5px);
+  margin-left: calc(550.94px - 35.5px);
   margin-top: 8px;
   text-align: right;
 }

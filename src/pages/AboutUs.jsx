@@ -30,7 +30,7 @@ export default function AboutUs() {
 
         {/* WHO */}
         <section className="about-card about-card--who scroll-zoom">
-          <div className="about-line"></div>         {/* moved ABOVE heading */}
+          <div className="about-line"></div>         
           <h2 className="about-title">Who We Are</h2>
           <p className="about-text">
             Beaver Creation is a dynamic company where imagination meets technology.
@@ -42,7 +42,7 @@ export default function AboutUs() {
 
         {/* MISSION */}
         <section className="about-card about-card--mission scroll-zoom">
-          <div className="about-line"></div>         {/* moved ABOVE heading */}
+          <div className="about-line"></div>         
           <h2 className="about-title about-title--right">Our Mission</h2>
           <p className="about-text about-text--right">
             To redefine creativity through innovation and deliver unparalleled experiences
@@ -52,7 +52,7 @@ export default function AboutUs() {
 
         {/* VISION */}
         <section className="about-card about-card--vision scroll-zoom">
-          <div className="about-line"></div>         {/* moved ABOVE heading */}
+          <div className="about-line"></div>         
           <h2 className="about-title about-title--center">Our Vision</h2>
           <p className="about-text about-text--center">
             Empowering brands, businesses, and individuals with solutions that merge
