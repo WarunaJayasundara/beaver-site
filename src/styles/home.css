@@ -1,34 +1,44 @@
 @import url("https://fonts.googleapis.com/css2?family=Jaro:wght@400&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Bruno+Ace&display=swap");
 
-
-/* MAIN HOME CONTAINER */
+/* ======================================================
+   HOME PAGE — Fixed Background (EXACT FIGMA POSITION)
+   (background-image is provided inline from the component)
+====================================================== */
+/* HOME PAGE — EXACT FIGMA LOOK */
 .home-page {
   width: 100%;
-  height: 100vh;
+  min-height: 1018px;
+  height: auto;
+
+  /* EXACT SAME AS FIGMA */
   background-size: cover;
-  background-position: center;
+  background-position: center top;   /* 🔥 this is the KEY */
   background-repeat: no-repeat;
+
+  background-attachment: fixed;      /* keep your fixed scroll */
+
   position: relative;
-  overflow: hidden;
+  overflow: visible;
 }
 
-/* Large desktops */
+/* 1440px desktop Figma height */
 @media (min-width: 1440px) {
   .home-page {
     height: 1018px;
   }
 }
 
-/* Dark overlay */
+
+/* Dark overlay to keep text readable */
 .overlay {
   position: absolute;
   inset: 0;
-  background: rgba(0, 0, 0, 0.6);
+  background: rgba(0, 0, 0, 0.58);
   z-index: 1;
 }
 
-/* CONTENT BLOCK */
+/* ========== CONTENT ========== */
 .home-content {
   position: absolute;
   top: 180px;
@@ -37,17 +47,21 @@
   z-index: 2;
 }
 
-/* TITLE */
+/* Hero title */
 .hero-title {
   font-family: "Jaro", sans-serif;
   font-size: 120px;
-  line-height: 120px;
+  line-height: 150px;
   color: #54BC79;
   margin-bottom: 20px;
-  white-space: normal;
+
+  text-shadow:
+    5px 5px 25px rgba(0, 0, 0, 0.95),
+    0 0 45px rgba(0, 0, 0, 0.7),
+    0 0 80px rgba(0, 0, 0, 0.55);
 }
 
-/* DESCRIPTION */
+/* Hero description */
 .hero-desc {
   font-family: "Jaro", sans-serif;
   font-size: 32px;
@@ -55,130 +69,101 @@
   width: 774px;
   color: white;
   margin: 10px 0 30px 0;
+
+  text-shadow:
+    3px 3px 15px rgba(0, 0, 0, 0.85),
+    0 0 35px rgba(0, 0, 0, 0.6);
 }
 
-/* BUTTON */
+/* CTA */
 .cta-btn {
-  display: flex;
-  justify-content: center;
-  align-items: center;
   width: 250px;
   height: 85px;
+
   font-family: "Bruno Ace", sans-serif;
   font-size: 16px;
   color: white;
-  background: transparent;
+
   border: 2px solid #31BB95;
+  background: transparent;
   border-radius: 8px;
-  cursor: pointer;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
   transition: 0.3s ease;
+  cursor: pointer;
 }
 .cta-btn:hover {
   background: #31BB95;
   color: black;
 }
 
-
-/* -------------------------------------------
-   🚀 NEW FIX – MEDIUM SCREENS (100% SOLVED)
---------------------------------------------*/
-@media (max-width: 1350px) {
+/* ========================
+   RESPONSIVE
+======================== */
+@media (max-width: 1024px) {
   .home-content {
     top: 140px;
     left: 40px;
-    width: 80%;
+    width: 70%;
   }
 
   .hero-title {
-    font-size: 80px;
-    line-height: 90px;
+    font-size: 90px;
+    line-height: 110px;
   }
 
   .hero-desc {
-    font-size: 24px;
-    width: 90%;
-  }
-
-  .cta-btn {
-    width: 210px;
-    height: 70px;
-  }
-}
-
-
-/* Tablets */
-@media (max-width: 1024px) {
-  .home-content {
-    top: 130px;
-    left: 40px;
-    width: 80%;
-  }
-
-  .hero-title {
-    font-size: 70px;
-    line-height: 80px;
-  }
-
-  .hero-desc {
-    font-size: 22px;
+    font-size: 26px;
     width: 90%;
   }
 }
 
-
-/* Mobile */
 @media (max-width: 767px) {
   .home-page {
-    min-height: 100vh;
     height: 100vh;
-    overflow: hidden;
+    min-height: unset;
+
+    /* mobile fallback (fixed is buggy on phones) */
+    background-attachment: scroll;
     background-position: center top;
   }
 
-  .overlay {
-    background: rgba(0, 0, 0, 0.55);
-  }
-
   .home-content {
-    top: 20vh;
+    top: 30vh;
     left: 5%;
     width: 90%;
+    z-index: 3;
   }
 
   .hero-title {
     font-size: 55px;
-    line-height: 55px;
-    margin-bottom: 12px;
+    line-height: 65px;
   }
 
   .hero-desc {
-    font-size: 18px;
-    width: 100%;
-    line-height: 140%;
+    font-size: 20px;
   }
 
   .cta-btn {
-    width: 170px;
-    height: 58px;
-    font-size: 14px;
-    margin-top: 15px;
+    width: 180px;
+    height: 60px;
   }
 }
 
-/* Small phones */
 @media (max-width: 600px) {
   .hero-title {
-    font-size: 42px;
-    line-height: 48px;
+    font-size: 48px;
+    line-height: 56px;
   }
-
   .hero-desc {
     font-size: 16px;
   }
-
   .cta-btn {
-    width: 150px;
-    height: 50px;
+    width: 160px;
+    height: 54px;
     font-size: 13px;
   }
 }
