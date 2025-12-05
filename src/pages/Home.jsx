@@ -1,8 +1,23 @@
-import React from "react";
+import React, { useEffect } from "react";
 import bg from "../assets/homebackground.jpg";
 import "../styles/Home.css";
 
 export default function Home() {
+
+  useEffect(() => {
+    const page = document.querySelector(".home-page");
+    if (!page) return;
+
+    function onScroll() {
+      const scrolled = window.scrollY;
+      const offset = scrolled * 0.015;
+      page.style.backgroundPosition = `center calc(20% + ${offset}px)`;
+    }
+
+    window.addEventListener("scroll", onScroll);
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
   return (
     <div className="home-page" style={{ backgroundImage: `url(${bg})` }}>
       <div className="overlay"></div>
