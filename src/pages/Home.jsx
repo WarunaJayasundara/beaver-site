@@ -1,8 +1,10 @@
 import React, { useEffect } from "react";
+import { useNavigate } from "react-router-dom";
 import bg from "../assets/homebackground.jpg";
 import "../styles/Home.css";
 
 export default function Home() {
+  const navigate = useNavigate();
 
   useEffect(() => {
     const page = document.querySelector(".home-page");
@@ -34,7 +36,13 @@ export default function Home() {
           solutions in music, gaming, animation, tech, and beyond.
         </p>
 
-        <button className="cta-btn">Let’s Get Together</button>
+        {/* BUTTON → SERVICES PAGE */}
+        <button
+          className="cta-btn"
+          onClick={() => navigate("/blog")}
+        >
+          Let’s Get Together
+        </button>
       </div>
     </div>
   );

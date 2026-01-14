@@ -1,0 +1,115 @@
+@import url("https://fonts.googleapis.com/css2?family=Jaro&display=swap");
+
+:root {
+  --accent: #1cc88a;
+}
+
+/* HERO */
+.blog-hero {
+  position: relative;
+  min-height: 100vh;
+  padding-top: 140px; /* navbar safe */
+  font-family: "Jaro", sans-serif;
+  overflow: hidden;
+}
+
+/* BACKGROUND IMAGE */
+.blog-bg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  z-index: 1;
+}
+
+/* BLACK OVERLAY */
+.blog-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    rgba(0, 0, 0, 0.55),
+    rgba(0, 0, 0, 0.85)
+  );
+  z-index: 2;
+}
+
+/* CONTENT */
+.blog-content {
+  position: relative;
+  z-index: 3;
+  max-width: 1200px;
+  margin: auto;
+  padding: 40px 20px 80px;
+  text-align: center;
+}
+
+/* TITLE */
+.blog-title {
+  font-size: 64px;
+  background: linear-gradient(180deg, #6fffc7, #ffffff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 10px;
+}
+
+.blog-line {
+  width: 220px;
+  height: 2px;
+  background: white;
+  margin: 0 auto 60px;
+}
+
+/* SERVICES GRID */
+.blog-services {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 32px;
+}
+
+/* CARD BASE */
+.blog-card {
+  border-radius: 18px;
+  padding: 28px 26px;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+/* WHITE CARDS */
+.blog-card.white {
+  background: #f4f6f5;
+  color: #000;
+}
+
+/* GREEN CARDS */
+.blog-card.green {
+  background: var(--accent);
+  color: #fff;
+}
+
+/* TEXT */
+.blog-card h2 {
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+.blog-card p {
+  font-size: 17px;
+  line-height: 1.4;
+}
+
+/* HOVER */
+.blog-card:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 0 50px rgba(28, 200, 138, 0.5);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .blog-title {
+    font-size: 42px;
+  }
+
+  .blog-services {
+    grid-template-columns: 1fr;
+  }
+}

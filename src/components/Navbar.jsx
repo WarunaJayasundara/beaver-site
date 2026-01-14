@@ -36,7 +36,7 @@ export default function Navbar() {
       <div className="nav-links">
         <NavLink to="/" end className="nav-item">Home</NavLink>
         <NavLink to="/about" className="nav-item">About Us</NavLink>
-        <NavLink to="/blog" className="nav-item">Blog</NavLink>
+        <NavLink to="/blog" className="nav-item">Services</NavLink>
         <NavLink to="/portfolio" className="nav-item">Portfolio</NavLink>
         <NavLink to="/contact" className="nav-item">Contact Us</NavLink>
       </div>
