@@ -1,0 +1,60 @@
+.portfolio-page {
+  min-height: 100vh;
+  background: #000;
+  color: #fff;
+  padding: 160px 40px;
+  font-family: "Jaro", sans-serif;
+  text-align: center;
+}
+
+.portfolio-title {
+  font-size: 64px;
+  background: linear-gradient(180deg, #00ffb9, #fff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.portfolio-desc {
+  max-width: 900px;
+  margin: 24px auto 80px;
+  font-size: 22px;
+  line-height: 1.5;
+}
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 40px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.portfolio-card {
+  text-decoration: none;
+  color: #fff;
+  border-radius: 18px;
+  overflow: hidden;
+  background: rgba(0, 0, 0, 0.6);
+  box-shadow: 0 0 80px rgba(49, 187, 149, 0.45);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.portfolio-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 140px rgba(49, 187, 149, 0.8);
+}
+
+.portfolio-image {
+  height: 200px;
+  background-size: cover;
+  background-position: center;
+}
+
+.portfolio-card h3 {
+  padding: 20px;
+  font-size: 22px;
+}
+
+.portfolio-cta {
+  margin-top: 80px;
+}

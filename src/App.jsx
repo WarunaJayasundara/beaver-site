@@ -8,7 +8,9 @@ import AboutUs from "./pages/AboutUs";
 import Blog from "./pages/Blog";
 import Services from "./pages/Services";
 import Portfolio from "./pages/Portfolio";
-import ContactUs from "./pages/ContactUs";
+import Contact from "./pages/Contact";
+import GetInTouch from "./pages/GetInTouch";
+import Project from "./pages/Project";
 
 export default function App() {
   return (
@@ -21,7 +23,11 @@ export default function App() {
         <Route path="/blog" element={<Blog />} />
         <Route path="/services" element={<Services />} />
         <Route path="/portfolio" element={<Portfolio />} />
-        <Route path="/contact" element={<ContactUs />} />
+        <Route path="/contact" element={<Contact />} />
+        <Route path="/get-in-touch" element={<GetInTouch />} />
+
+        {/* PROJECT DETAILS */}
+        <Route path="/projects" element={<Project />} />
       </Routes>
 
       <Footer />

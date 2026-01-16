@@ -1,0 +1,109 @@
+@import url("https://fonts.googleapis.com/css2?family=Jaro&display=swap");
+
+:root {
+  --accent: #5ac37a;
+  --bg-card: #2f2a2a;
+}
+
+/* PAGE */
+.getintouch-page {
+  min-height: 100vh;
+  background: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 140px 20px;
+  font-family: "Jaro", sans-serif;
+}
+
+/* CARD */
+.getintouch-card {
+  width: 100%;
+  max-width: 1100px;
+  background: var(--bg-card);
+  padding: 60px 70px;
+  border-radius: 10px;
+  box-shadow: 0 0 0 2px #1c1c1c;
+}
+
+/* TITLE */
+.getintouch-title {
+  color: var(--accent);
+  font-size: 48px;
+  margin-bottom: 40px;
+  letter-spacing: 2px;
+}
+
+/* FORM */
+.getintouch-form .row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  margin-bottom: 30px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+}
+
+.field.full {
+  margin-bottom: 40px;
+}
+
+/* LABEL */
+.field label {
+  color: #ffffff;
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+/* INPUTS */
+.field input,
+.field textarea {
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid var(--accent);
+  padding: 10px 6px;
+  font-size: 16px;
+  color: #fff;
+  outline: none;
+}
+
+.field input::placeholder,
+.field textarea::placeholder {
+  color: #bcbcbc;
+}
+
+/* BUTTON */
+.send-btn {
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  padding: 14px 42px;
+  font-size: 18px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.send-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 30px rgba(90, 195, 122, 0.6);
+}
+
+/* MOBILE */
+@media (max-width: 900px) {
+  .getintouch-card {
+    padding: 40px 26px;
+  }
+
+  .getintouch-title {
+    font-size: 36px;
+  }
+
+  .getintouch-form .row {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}

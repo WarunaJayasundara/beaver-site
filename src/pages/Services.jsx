@@ -1,77 +1,87 @@
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
+import { useEffect } from "react";
 import "../styles/Services.css";
 import Group65 from "../assets/Group65.png";
 
 export default function Services() {
+  const location = useLocation();
+
+  // ✅ FIX: scroll to section when coming from Blog
+  useEffect(() => {
+    if (location.hash) {
+      const id = location.hash.replace("#", "");
+      const element = document.getElementById(id);
+      if (element) {
+        setTimeout(() => {
+          element.scrollIntoView({ behavior: "smooth", block: "start" });
+        }, 100);
+      }
+    }
+  }, [location]);
+
   return (
     <div className="services-page">
 
-      <Link to="/blog" className="back-btn">Back To The Page</Link>
+      
 
-{/* ================= CREATIVE ================= */}
-<section id="creative" className="service-section">
+      {/* ================= CREATIVE ================= */}
+      <section id="creative" className="service-section">
+        <h1 className="service-title">Creative Media Solutions</h1>
 
-  <h1 className="service-title">Creative Media Solutions</h1>
+        <p className="service-desc">
+          Bring your brand and ideas to life with unforgettable visuals,
+          sound, and gameplay.
+        </p>
 
-  <p className="service-desc">
-    Bring your brand and ideas to life with unforgettable visuals,
-    sound, and gameplay.
-  </p>
+        <h2 className="division-title">Divisions</h2>
 
-  <h2 className="division-title">Divisions</h2>
+        <div className="service-card left">
+          <h3>Digital Advertising & Entertainment</h3>
+          <p>
+            Crafting impactful advertisements and immersive entertainment
+            experiences to engage your audience on a deeper level.
+          </p>
+        </div>
 
-  {/* ---- TEXT CONTENT ---- */}
-  <div className="service-card left">
-    <h3>Digital Advertising & Entertainment</h3>
-    <p>
-      Crafting impactful advertisements and immersive entertainment
-      experiences to engage your audience on a deeper level.
-    </p>
-  </div>
+        <div className="service-card right">
+          <h3>Digital Audio Production</h3>
+          <p>
+            From original compositions to sound design, we produce exceptional
+            audio that elevates every project.
+          </p>
+        </div>
 
-  <div className="service-card right">
-    <h3>Digital Audio Production</h3>
-    <p>
-      From original compositions to sound design, we produce exceptional
-      audio that elevates every project.
-    </p>
-  </div>
+        <div className="service-card left">
+          <h3>3D Animation</h3>
+          <p>
+            Stunning visual storytelling through high-quality animations that
+            captivate and inspire.
+          </p>
+        </div>
 
-  <div className="service-card left">
-    <h3>3D Animation</h3>
-    <p>
-      Stunning visual storytelling through high-quality animations that
-      captivate and inspire.
-    </p>
-  </div>
+        <div className="service-card right">
+          <h3>Game Development</h3>
+          <p>
+            Developing immersive, innovative games with unique concepts and
+            unforgettable gameplay.
+          </p>
+        </div>
 
-  <div className="service-card right">
-    <h3>Game Development</h3>
-    <p>
-      Developing immersive, innovative games with unique concepts and
-      unforgettable gameplay.
-    </p>
-  </div>
+        <h2 className="division-title">Software Engineering Divisions</h2>
 
-   <p className="division-title">
-   Software Engineering Divisions
-  </p>
-
-  {/* ---- IMAGE AFTER CONTENT ---- */}
-  <div className="creative-image-wrapper">
-    <img
-      src={Group65}
-      alt="Creative Media Divisions"
-      className="creative-image"
-    />
-  </div>
-
-</section>
-
+        <div className="creative-image-wrapper">
+          <img
+            src={Group65}
+            alt="Software Engineering Divisions"
+            className="creative-image"
+          />
+        </div>
+      </section>
 
       {/* ================= DIGITAL ================= */}
       <section id="digital" className="service-section">
         <h1 className="service-title">Digital Platforms & Applications</h1>
+
         <p className="service-desc">
           Designing and building the digital tools to transform your vision
           into reality.
@@ -107,6 +117,7 @@ export default function Services() {
       {/* ================= SMART ================= */}
       <section id="smart" className="service-section">
         <h1 className="service-title">Smart Engineering & Automation</h1>
+
         <p className="service-desc">
           Revolutionizing operations with intelligent solutions and
           advanced automation.
@@ -142,6 +153,7 @@ export default function Services() {
       {/* ================= R&D ================= */}
       <section id="rnd" className="service-section">
         <h1 className="service-title">R&D & Innovation</h1>
+
         <p className="service-desc">
           Turning bold ideas into groundbreaking solutions for a better tomorrow.
         </p>
@@ -164,6 +176,7 @@ export default function Services() {
           </p>
         </div>
       </section>
+
     </div>
   );
 }
