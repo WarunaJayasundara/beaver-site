@@ -1,7 +1,7 @@
 import React, { useEffect } from "react";
 import { useNavigate } from "react-router-dom";
 import bg from "../assets/homebackground.jpg";
-import "../styles/Home.css";
+import "../styles/home.css";
 
 export default function Home() {
   const navigate = useNavigate();
